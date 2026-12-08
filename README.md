@@ -1,4 +1,4 @@
-## Hi there 👋
+The texts in this repository are not licensed for use in training machine-learning or AI models, or for text and data mining.
 
 <!--
 **FelisApricans/FelisApricans** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
